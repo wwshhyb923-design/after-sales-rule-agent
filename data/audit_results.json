@@ -1,0 +1,13 @@
+[
+  {"ticket_id": "T-1001", "decision": "RETURN", "decision_label": "退货退款", "amount": 499, "auditor": "主管L"},
+  {"ticket_id": "T-1002", "decision": "REPLACE", "decision_label": "补发", "amount": 89, "auditor": "主管L"},
+  {"ticket_id": "T-1003", "decision": "NEXT_DAY_TODO", "decision_label": "次日待办（待补材料）", "amount": 0, "auditor": "主管L"},
+  {"ticket_id": "T-1004", "decision": "RETURN", "decision_label": "退货退款", "amount": 1299, "auditor": "主管L"},
+  {"ticket_id": "T-1005", "decision": "COMPENSATE", "decision_label": "补偿", "amount": 50, "auditor": "主管M"},
+  {"ticket_id": "T-1006", "decision": "COMPENSATE", "decision_label": "补偿", "amount": 30, "auditor": "主管M"},
+  {"ticket_id": "T-1007", "decision": "RETURN", "decision_label": "退货退款", "amount": 259, "auditor": "主管M"},
+  {"ticket_id": "T-1008", "decision": "COMPENSATE", "decision_label": "补偿", "amount": 100, "auditor": "主管M"},
+  {"ticket_id": "T-1011", "decision": "RETURN", "decision_label": "退货退款", "amount": 260, "auditor": "主管L"},
+  {"ticket_id": "T-1012", "decision": "NEXT_DAY_TODO", "decision_label": "次日待办（待补材料）", "amount": 0, "auditor": "主管L"},
+  {"ticket_id": "T-1013", "decision": "RETURN", "decision_label": "退货退款", "amount": 520, "auditor": "主管L"}
+]

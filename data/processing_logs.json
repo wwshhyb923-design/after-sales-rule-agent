@@ -1,0 +1,13 @@
+[
+  {"ticket_id": "T-1001", "decision": "RETURN", "decision_label": "退货退款", "amount": 499, "executed_by": "客服A"},
+  {"ticket_id": "T-1002", "decision": "REPLACE", "decision_label": "补发", "amount": 89, "executed_by": "客服A"},
+  {"ticket_id": "T-1003", "decision": "NEXT_DAY_TODO", "decision_label": "次日待办（待补材料）", "amount": 0, "executed_by": "客服B"},
+  {"ticket_id": "T-1004", "decision": "REVIEW", "decision_label": "转人工复核", "amount": 0, "executed_by": "客服B"},
+  {"ticket_id": "T-1005", "decision": "COMPENSATE", "decision_label": "补偿", "amount": 80, "executed_by": "客服C"},
+  {"ticket_id": "T-1006", "decision": "COMPENSATE", "decision_label": "补偿", "amount": 30, "executed_by": "客服C"},
+  {"ticket_id": "T-1007", "decision": "RETURN", "decision_label": "退货退款", "amount": 259, "executed_by": "客服A"},
+  {"ticket_id": "T-1008", "decision": "REPLACE", "decision_label": "补发", "amount": 199, "executed_by": "客服B"},
+  {"ticket_id": "T-1011", "decision": "REVIEW", "decision_label": "转人工复核", "amount": 0, "executed_by": "客服C"},
+  {"ticket_id": "T-1012", "decision": "NEXT_DAY_TODO", "decision_label": "次日待办（待补材料）", "amount": 0, "executed_by": "客服B"},
+  {"ticket_id": "T-1013", "decision": "RETURN", "decision_label": "退货退款", "amount": 520, "executed_by": "客服A"}
+]
